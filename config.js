@@ -1,5 +1,5 @@
 window.FIREBASE_CONFIG = {
-  apiKey: "AIzaSyD2MILUdWODTORCJY3WzDmFuPJh0FMD_8M",
+  apiKey: "AIzaSyD2MIlUdWODTORCJY3WzDmFuPJh0FMD_8M",
   authDomain: "zeiterfassung-digitale-medien.firebaseapp.com",
   projectId: "zeiterfassung-digitale-medien",
   storageBucket: "zeiterfassung-digitale-medien.firebasestorage.app",
