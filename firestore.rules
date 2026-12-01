@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/items/{id} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow create: if request.auth != null && request.auth.uid == uid;
+      // Unterschriebene Protokolle sind unveränderlich
+      allow update: if request.auth != null && request.auth.uid == uid
+        && resource.data.kind != 'protocol'
+        && request.resource.data.kind == resource.data.kind
+        && request.resource.data.updatedAt > resource.data.updatedAt;
+      allow delete: if false;
+    }
+  }
+}
