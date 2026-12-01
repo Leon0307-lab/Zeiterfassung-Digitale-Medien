@@ -1,3 +1,8 @@
-// Firebase-Konfiguration (siehe README, Schritt 2). null = App läuft nur lokal.
-// Beispiel: window.FIREBASE_CONFIG = { apiKey:"...", authDomain:"...", projectId:"...", appId:"..." };
-window.FIREBASE_CONFIG = null;
+window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD2MILUdWODTORCJY3WzDmFuPJh0FMD_8M",
+  authDomain: "zeiterfassung-digitale-medien.firebaseapp.com",
+  projectId: "zeiterfassung-digitale-medien",
+  storageBucket: "zeiterfassung-digitale-medien.firebasestorage.app",
+  messagingSenderId: "138957520703",
+  appId: "1:138957520703:web:c675e146a9603811a7dd8a"
+};
